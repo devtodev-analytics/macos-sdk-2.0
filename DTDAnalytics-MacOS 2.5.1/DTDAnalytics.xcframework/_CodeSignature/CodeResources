@@ -6,7 +6,7 @@
 	<dict>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/DTDAnalytics</key>
 		<data>
-		vvvgtCqNi0jnIGl4iLqt9fLh6N8=
+		pKHyj5sqf8/mK2JVxO5DAyUBWLk=
 		</data>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Headers/DTDAnalytics-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/arm64-apple-macos.abi.json</key>
 		<data>
-		fB24ngcurdYc7wN2OTlhk3VSJpg=
+		XC621/gBpIKxnvU8C7Gc69/SLo0=
 		</data>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<data>
-		fB24ngcurdYc7wN2OTlhk3VSJpg=
+		XC621/gBpIKxnvU8C7Gc69/SLo0=
 		</data>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<data>
@@ -103,11 +103,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vvvgtCqNi0jnIGl4iLqt9fLh6N8=
+			pKHyj5sqf8/mK2JVxO5DAyUBWLk=
 			</data>
 			<key>hash2</key>
 			<data>
-			LheXBBgtVZ8i5/2ocXS5Sbfsw040cCAlJZgJeSid5CY=
+			GRGf1RuCZRBEaF7d8yFpkHXep7WsQbNLMkdJlyINiZ8=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Headers/DTDAnalytics-Swift.h</key>
@@ -136,11 +136,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			fB24ngcurdYc7wN2OTlhk3VSJpg=
+			XC621/gBpIKxnvU8C7Gc69/SLo0=
 			</data>
 			<key>hash2</key>
 			<data>
-			r275+AG7WEUbSJ8Fqyj1gTo6PDSaVGcAtsyETAOOkJI=
+			mlwPeAKExli21Zf4o9zC0hGsPcK7dincvYWf4rrC5Ag=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -202,11 +202,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			fB24ngcurdYc7wN2OTlhk3VSJpg=
+			XC621/gBpIKxnvU8C7Gc69/SLo0=
 			</data>
 			<key>hash2</key>
 			<data>
-			r275+AG7WEUbSJ8Fqyj1gTo6PDSaVGcAtsyETAOOkJI=
+			mlwPeAKExli21Zf4o9zC0hGsPcK7dincvYWf4rrC5Ag=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/DTDAnalytics.framework/Versions/A/Modules/DTDAnalytics.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
