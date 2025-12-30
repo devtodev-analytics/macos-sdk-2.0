@@ -35,16 +35,10 @@ import os
   @objc deinit
 }
 @objc public protocol DTDRemoteConfigListener {
-  @objc(onReceivedResult:) func onReceived(result: DTDAnalytics.DTDRemoteConfigReceiveResult)
-  @objc func onPrepareToChange()
-  @objc(onChangedResult:error:) func onChanged(result: DTDAnalytics.DTDRemoteConfigChangeResult, error: (any Swift.Error)?)
+  @objc(onChangedResult:) func onChanged(update: DTDAnalytics.DTDRemoteConfigUpdate)
 }
 @_inheritsConvenienceInitializers @objc final public class DTDRemoteConfig : ObjectiveC.NSObject {
   @objc override dynamic public init()
-  @objc public static var remoteConfigWaiting: Swift.Double {
-    @objc get
-    @objc set
-  }
   @objc public static var groupDefinitionWaiting: Swift.Double {
     @objc get
     @objc set
@@ -59,6 +53,7 @@ import os
   @objc public static func applyConfig()
   @objc public static func cacheTestExperiment()
   @objc public static func resetConfig()
+  @objc public static func invalidateActiveConfig()
   @objc deinit
 }
 @objc(ReceiptStatus) public enum DTDReceiptStatus : Swift.Int {
@@ -80,7 +75,6 @@ import os
   @objc(hasKey:) final public func hasKey(_ key: Swift.String) -> Swift.Bool
   @objc final public subscript(key: Swift.String) -> DTDAnalytics.DTDRemoteConfigValue {
     @objc get
-    @objc set
   }
   @objc deinit
 }
@@ -144,8 +138,8 @@ extension DTDAnalytics.DTDRemoteConfigCollection : Swift.Collection {
   @objc public static func currentBalance(balance: [Swift.String : Swift.Int])
   @objc(applicationKey:configuration:) public static func initialize(applicationKey: Swift.String, configuration: DTDAnalytics.DTDAnalyticsConfiguration)
   @objc(applicationKey:) public static func initialize(applicationKey: Swift.String)
-  @objc(applicationKey:configuration:abConfigListener:) public static func initializeWithAbTest(applicationKey: Swift.String, configuration: DTDAnalytics.DTDAnalyticsConfiguration, abConfigListener: any DTDAnalytics.DTDRemoteConfigListener)
-  @objc(applicationKey:abConfigListener:) public static func initializeWithAbTest(applicationKey: Swift.String, abConfigListener: any DTDAnalytics.DTDRemoteConfigListener)
+  @objc(applicationKey:configuration:abConfigListener:) public static func initializeWithRemoteConfig(applicationKey: Swift.String, configuration: DTDAnalytics.DTDAnalyticsConfiguration, abConfigListener: any DTDAnalytics.DTDRemoteConfigListener)
+  @objc(applicationKey:abConfigListener:) public static func initializeWithRemoteConfig(applicationKey: Swift.String, abConfigListener: any DTDAnalytics.DTDRemoteConfigListener)
   @objc(customEvent:) public static func customEvent(eventName: Swift.String)
   @objc(customEvent:withParameters:) public static func customEvent(eventName: Swift.String, parameters: DTDAnalytics.DTDCustomEventParameters)
   @objc public static func sendBufferedEvents()
@@ -171,10 +165,11 @@ extension DTDAnalytics.DTDRemoteConfigCollection : Swift.Collection {
   @objc public static func adImpression(network: Swift.String, revenue: Swift.Double, placement: Swift.String?, unit: Swift.String?)
   @objc deinit
 }
-@objc public enum DTDRemoteConfigSource : Swift.Int {
-  case empty = 0
-  case remote = 1
-  case defaults = 2
+@objc public enum DTDRemoteConfigSource : Swift.Int, Swift.Codable, Swift.RawRepresentable {
+  case undefined = 0
+  case defaults = 1
+  case remote = 2
+  case abTest = 3
   public init?(rawValue: Swift.Int)
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
@@ -210,6 +205,16 @@ extension DTDAnalytics.DTDRemoteConfigSource : Swift.CustomStringConvertible {
 extension DTDAnalytics.DTDAccrualType : Swift.CustomStringConvertible {
   public var description: Swift.String {
     get
+  }
+}
+@_hasMissingDesignatedInitializers @objc final public class DTDRemoteConfigChangeKey : ObjectiveC.NSObject {
+  @objc final public let key: Swift.String
+  @objc final public let source: DTDAnalytics.DTDRemoteConfigSource
+  @objc deinit
+}
+extension DTDAnalytics.DTDRemoteConfigChangeKey {
+  @objc override final public var description: Swift.String {
+    @objc get
   }
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class DTDVerifyResponse : ObjectiveC.NSObject {
@@ -254,6 +259,16 @@ extension DTDAnalytics.DTDAccrualType : Swift.CustomStringConvertible {
   }
   public var rawValue: Swift.Int {
     get
+  }
+}
+extension Swift.Array {
+  @inlinable internal var isNotEmpty: Swift.Bool {
+    get { return !self.isEmpty }
+  }
+}
+extension Swift.Dictionary {
+  @inlinable internal var isNotEmpty: Swift.Bool {
+    get { return !self.isEmpty }
   }
 }
 @objc public enum DTDTrackingStatus : Swift.Int {
@@ -325,6 +340,10 @@ extension DTDAnalytics.DTDTrackingStatus : Swift.CustomStringConvertible {
   @objc public static let tumblr: DTDAnalytics.DTDSocialNetwork
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc final public class DTDRemoteConfigUpdate : ObjectiveC.NSObject {
+  @objc final public let keys: [DTDAnalytics.DTDRemoteConfigChangeKey]
+  @objc deinit
+}
 @objc public enum DTDRemoteConfigChangeResult : Swift.Int {
   case failure = 0
   case success = 1
@@ -339,19 +358,9 @@ extension DTDAnalytics.DTDRemoteConfigChangeResult : Swift.CustomStringConvertib
     get
   }
 }
-@objc public enum DTDRemoteConfigReceiveResult : Swift.Int {
-  case failure = 0
-  case success = 1
-  case empty = 2
-  public init?(rawValue: Swift.Int)
-  public typealias RawValue = Swift.Int
-  public var rawValue: Swift.Int {
-    get
-  }
-}
-extension DTDAnalytics.DTDRemoteConfigReceiveResult : Swift.CustomStringConvertible {
-  public var description: Swift.String {
-    get
+extension Swift.String {
+  @inlinable internal var isNotEmpty: Swift.Bool {
+    get { return !self.isEmpty }
   }
 }
 @_inheritsConvenienceInitializers @objc public class DTDAntiCheat : ObjectiveC.NSObject {
@@ -381,7 +390,6 @@ extension DTDAnalytics.DTDReceiptStatus : Swift.Hashable {}
 extension DTDAnalytics.DTDReceiptStatus : Swift.RawRepresentable {}
 extension DTDAnalytics.DTDRemoteConfigSource : Swift.Equatable {}
 extension DTDAnalytics.DTDRemoteConfigSource : Swift.Hashable {}
-extension DTDAnalytics.DTDRemoteConfigSource : Swift.RawRepresentable {}
 extension DTDAnalytics.DTDAccrualType : Swift.Equatable {}
 extension DTDAnalytics.DTDAccrualType : Swift.Hashable {}
 extension DTDAnalytics.DTDAccrualType : Swift.RawRepresentable {}
@@ -394,6 +402,3 @@ extension DTDAnalytics.DTDTrackingStatus : Swift.RawRepresentable {}
 extension DTDAnalytics.DTDRemoteConfigChangeResult : Swift.Equatable {}
 extension DTDAnalytics.DTDRemoteConfigChangeResult : Swift.Hashable {}
 extension DTDAnalytics.DTDRemoteConfigChangeResult : Swift.RawRepresentable {}
-extension DTDAnalytics.DTDRemoteConfigReceiveResult : Swift.Equatable {}
-extension DTDAnalytics.DTDRemoteConfigReceiveResult : Swift.Hashable {}
-extension DTDAnalytics.DTDRemoteConfigReceiveResult : Swift.RawRepresentable {}

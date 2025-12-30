@@ -670,10 +670,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) DTDReferralP
 SWIFT_CLASS("_TtC12DTDAnalytics15DTDRemoteConfig")
 @interface DTDRemoteConfig : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-/// AB test configuration wait time. Default 0.0 (Unlimited)
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class) double remoteConfigWaiting;)
-+ (double)remoteConfigWaiting SWIFT_WARN_UNUSED_RESULT;
-+ (void)setRemoteConfigWaiting:(double)newValue;
 /// Experiment group waiting time. Default 10.0
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class) double groupDefinitionWaiting;)
 + (double)groupDefinitionWaiting SWIFT_WARN_UNUSED_RESULT;
@@ -691,6 +687,23 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) DTDRemoteCon
 + (void)cacheTestExperiment;
 /// Reset configuration, cancel experiment
 + (void)resetConfig;
++ (void)invalidateActiveConfig;
+@end
+
+enum DTDRemoteConfigSource : NSInteger;
+
+SWIFT_CLASS("_TtC12DTDAnalytics24DTDRemoteConfigChangeKey")
+@interface DTDRemoteConfigChangeKey : NSObject
+@property (nonatomic, readonly, copy) NSString * _Nonnull key;
+@property (nonatomic, readonly) enum DTDRemoteConfigSource source;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+
+@interface DTDRemoteConfigChangeKey (SWIFT_EXTENSION(DTDAnalytics))
+/// String description of source
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
 @end
 
 /// Result of a configuration change
@@ -709,55 +722,43 @@ SWIFT_CLASS("_TtC12DTDAnalytics25DTDRemoteConfigCollection")
 /// Check if current configuration have value for a key
 - (BOOL)hasKey:(NSString * _Nonnull)key SWIFT_WARN_UNUSED_RESULT;
 - (DTDRemoteConfigValue * _Nonnull)objectForKeyedSubscript:(NSString * _Nonnull)key SWIFT_WARN_UNUSED_RESULT;
-- (void)setObject:(DTDRemoteConfigValue * _Nonnull)newValue forKeyedSubscript:(NSString * _Nonnull)key;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
 
-enum DTDRemoteConfigReceiveResult : NSInteger;
+@class DTDRemoteConfigUpdate;
 
 /// A listener for working with configuration
 SWIFT_PROTOCOL("_TtP12DTDAnalytics23DTDRemoteConfigListener_")
 @protocol DTDRemoteConfigListener
-/// The method is called when the configuration has been received
-/// <ul>
-///   <li>
-///     Parameters:
-///   </li>
-///   <li>
-///     result: The result of receiving the configuration
-///   </li>
-/// </ul>
-- (void)onReceivedResult:(enum DTDRemoteConfigReceiveResult)result;
-/// The method is called when the configuration might change
-- (void)onPrepareToChange;
 /// The method is called when there was a change in the remote configuration
 /// \param result Result of a configuration change
 ///
 /// \param error Informing error
 ///
-- (void)onChangedResult:(enum DTDRemoteConfigChangeResult)result error:(NSError * _Nullable)error;
+- (void)onChangedResult:(DTDRemoteConfigUpdate * _Nonnull)update;
 @end
-
-typedef SWIFT_ENUM(NSInteger, DTDRemoteConfigReceiveResult, open) {
-/// An error occurred while receiving the configuration
-  DTDRemoteConfigReceiveResultFailure = 0,
-/// The configuration has been successfully receiving
-  DTDRemoteConfigReceiveResultSuccess = 1,
-/// The configuration has been successfully receiving, but experimnets list is empty
-  DTDRemoteConfigReceiveResultEmpty = 2,
-};
 
 /// Source of configuration values
 typedef SWIFT_ENUM(NSInteger, DTDRemoteConfigSource, open) {
 /// Empty value
-  DTDRemoteConfigSourceEmpty = 0,
-/// Remote value
-  DTDRemoteConfigSourceRemote = 1,
+  DTDRemoteConfigSourceUndefined = 0,
 /// Default value
-  DTDRemoteConfigSourceDefaults = 2,
+  DTDRemoteConfigSourceDefaults = 1,
+/// Remote value
+  DTDRemoteConfigSourceRemote = 2,
+/// AbTest value
+  DTDRemoteConfigSourceAbTest = 3,
 };
+
+
+SWIFT_CLASS("_TtC12DTDAnalytics21DTDRemoteConfigUpdate")
+@interface DTDRemoteConfigUpdate : NSObject
+@property (nonatomic, readonly, copy) NSArray<DTDRemoteConfigChangeKey *> * _Nonnull keys;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
 
 
 /// Wrapper for remote parameter values, with methods to get parameter values as different types.
@@ -1602,10 +1603,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) DTDReferralP
 SWIFT_CLASS("_TtC12DTDAnalytics15DTDRemoteConfig")
 @interface DTDRemoteConfig : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-/// AB test configuration wait time. Default 0.0 (Unlimited)
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class) double remoteConfigWaiting;)
-+ (double)remoteConfigWaiting SWIFT_WARN_UNUSED_RESULT;
-+ (void)setRemoteConfigWaiting:(double)newValue;
 /// Experiment group waiting time. Default 10.0
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class) double groupDefinitionWaiting;)
 + (double)groupDefinitionWaiting SWIFT_WARN_UNUSED_RESULT;
@@ -1623,6 +1620,23 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) DTDRemoteCon
 + (void)cacheTestExperiment;
 /// Reset configuration, cancel experiment
 + (void)resetConfig;
++ (void)invalidateActiveConfig;
+@end
+
+enum DTDRemoteConfigSource : NSInteger;
+
+SWIFT_CLASS("_TtC12DTDAnalytics24DTDRemoteConfigChangeKey")
+@interface DTDRemoteConfigChangeKey : NSObject
+@property (nonatomic, readonly, copy) NSString * _Nonnull key;
+@property (nonatomic, readonly) enum DTDRemoteConfigSource source;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+
+@interface DTDRemoteConfigChangeKey (SWIFT_EXTENSION(DTDAnalytics))
+/// String description of source
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
 @end
 
 /// Result of a configuration change
@@ -1641,55 +1655,43 @@ SWIFT_CLASS("_TtC12DTDAnalytics25DTDRemoteConfigCollection")
 /// Check if current configuration have value for a key
 - (BOOL)hasKey:(NSString * _Nonnull)key SWIFT_WARN_UNUSED_RESULT;
 - (DTDRemoteConfigValue * _Nonnull)objectForKeyedSubscript:(NSString * _Nonnull)key SWIFT_WARN_UNUSED_RESULT;
-- (void)setObject:(DTDRemoteConfigValue * _Nonnull)newValue forKeyedSubscript:(NSString * _Nonnull)key;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
 
-enum DTDRemoteConfigReceiveResult : NSInteger;
+@class DTDRemoteConfigUpdate;
 
 /// A listener for working with configuration
 SWIFT_PROTOCOL("_TtP12DTDAnalytics23DTDRemoteConfigListener_")
 @protocol DTDRemoteConfigListener
-/// The method is called when the configuration has been received
-/// <ul>
-///   <li>
-///     Parameters:
-///   </li>
-///   <li>
-///     result: The result of receiving the configuration
-///   </li>
-/// </ul>
-- (void)onReceivedResult:(enum DTDRemoteConfigReceiveResult)result;
-/// The method is called when the configuration might change
-- (void)onPrepareToChange;
 /// The method is called when there was a change in the remote configuration
 /// \param result Result of a configuration change
 ///
 /// \param error Informing error
 ///
-- (void)onChangedResult:(enum DTDRemoteConfigChangeResult)result error:(NSError * _Nullable)error;
+- (void)onChangedResult:(DTDRemoteConfigUpdate * _Nonnull)update;
 @end
-
-typedef SWIFT_ENUM(NSInteger, DTDRemoteConfigReceiveResult, open) {
-/// An error occurred while receiving the configuration
-  DTDRemoteConfigReceiveResultFailure = 0,
-/// The configuration has been successfully receiving
-  DTDRemoteConfigReceiveResultSuccess = 1,
-/// The configuration has been successfully receiving, but experimnets list is empty
-  DTDRemoteConfigReceiveResultEmpty = 2,
-};
 
 /// Source of configuration values
 typedef SWIFT_ENUM(NSInteger, DTDRemoteConfigSource, open) {
 /// Empty value
-  DTDRemoteConfigSourceEmpty = 0,
-/// Remote value
-  DTDRemoteConfigSourceRemote = 1,
+  DTDRemoteConfigSourceUndefined = 0,
 /// Default value
-  DTDRemoteConfigSourceDefaults = 2,
+  DTDRemoteConfigSourceDefaults = 1,
+/// Remote value
+  DTDRemoteConfigSourceRemote = 2,
+/// AbTest value
+  DTDRemoteConfigSourceAbTest = 3,
 };
+
+
+SWIFT_CLASS("_TtC12DTDAnalytics21DTDRemoteConfigUpdate")
+@interface DTDRemoteConfigUpdate : NSObject
+@property (nonatomic, readonly, copy) NSArray<DTDRemoteConfigChangeKey *> * _Nonnull keys;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
 
 
 /// Wrapper for remote parameter values, with methods to get parameter values as different types.
