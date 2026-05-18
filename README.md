@@ -1,6 +1,16 @@
 Latest Version
 --------------
-##### _May 8, 2026_ - [v2.6.1](https://github.com/devtodev-analytics/macos-sdk-2.0/releases/latest)
+##### _May 18, 2026_ - [v2.6.2](https://github.com/devtodev-analytics/macos-sdk-2.0/releases/latest)
+
+## Install via Swift Package Manager
+
+1. In Xcode, open your project and go to **File → Add Package Dependencies…**
+2. Enter the repository URL:
+https://github.com/devtodev-analytics/macos-sdk-2.0
+3. Choose the version rule — **Up to Next Major Version** from `2.6.2` is recommended.
+4. Select the products you need:
+   - **DTDAnalytics** — analytics SDK
+5. Click **Add Package**.
 
 Getting Started
 ---------------
