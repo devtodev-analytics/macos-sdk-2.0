@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let releaseVersion = "2.6.2"
-let analyticsChecksum = "da1b3027757759599916715db7b2798731a0c3521856cffaf13789bea7c4c494"
+let releaseVersion = "2.6.3"
+let analyticsChecksum = "d6c9280b1a4a6334fccddbfb74106539e72ce351649da6d5e80e09ca17d5085a"
 
 let releaseBase = "https://github.com/devtodev-analytics/macos-sdk-2.0/releases/download/v\(releaseVersion)"
 

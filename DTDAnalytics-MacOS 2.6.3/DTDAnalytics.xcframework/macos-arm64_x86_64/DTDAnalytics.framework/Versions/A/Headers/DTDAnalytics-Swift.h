@@ -330,6 +330,7 @@ SWIFT_CLASS("_TtC12DTDAnalytics12DTDAnalytics")
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class) enum DTDLogLevel logLevel;)
 + (enum DTDLogLevel)logLevel SWIFT_WARN_UNUSED_RESULT;
 + (void)setLogLevel:(enum DTDLogLevel)newValue;
+/// A list of fallback URLs used when the primary host is unavailable.
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, copy) NSArray<NSString *> * _Nonnull fallbackProxyUrls;)
 + (NSArray<NSString *> * _Nonnull)fallbackProxyUrls SWIFT_WARN_UNUSED_RESULT;
 + (void)setFallbackProxyUrls:(NSArray<NSString *> * _Nonnull)newValue;
@@ -1266,6 +1267,7 @@ SWIFT_CLASS("_TtC12DTDAnalytics12DTDAnalytics")
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class) enum DTDLogLevel logLevel;)
 + (enum DTDLogLevel)logLevel SWIFT_WARN_UNUSED_RESULT;
 + (void)setLogLevel:(enum DTDLogLevel)newValue;
+/// A list of fallback URLs used when the primary host is unavailable.
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, copy) NSArray<NSString *> * _Nonnull fallbackProxyUrls;)
 + (NSArray<NSString *> * _Nonnull)fallbackProxyUrls SWIFT_WARN_UNUSED_RESULT;
 + (void)setFallbackProxyUrls:(NSArray<NSString *> * _Nonnull)newValue;

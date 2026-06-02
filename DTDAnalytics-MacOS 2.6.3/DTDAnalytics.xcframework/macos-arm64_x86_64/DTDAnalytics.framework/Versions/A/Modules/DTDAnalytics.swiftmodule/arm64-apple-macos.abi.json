@@ -3701,7 +3701,8 @@
             "declAttributes": [
               "Final",
               "AccessControl",
-              "ObjC"
+              "ObjC",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -16666,14 +16667,14 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Extensions\/Codable.swift",
       "kind": "StringLiteral",
-      "offset": 8656,
+      "offset": 8669,
       "length": 28,
       "value": "\"AnyCodable(\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Extensions\/Codable.swift",
       "kind": "StringLiteral",
-      "offset": 8682,
+      "offset": 8695,
       "length": 1,
       "value": "\")\""
     },
@@ -17527,112 +17528,133 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 1684,
+      "offset": 1603,
       "length": 51,
       "value": "\"[A\/B-Test Module] Default parameters were applied\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 1903,
+      "offset": 1822,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 1942,
+      "offset": 1861,
       "length": 96,
       "value": "\"In the \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 1962,
+      "offset": 1881,
       "length": 6,
       "value": "\" method an error has occurred: The Remote configuration is not initialized!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 2122,
+      "offset": 2041,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2161,
+      "offset": 2080,
       "length": 83,
       "value": "\"In the \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 2181,
+      "offset": 2100,
       "length": 6,
       "value": "\" method an error has occurred: The SDK is not initialized yet!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 2630,
+      "offset": 2549,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 3168,
+      "offset": 3087,
       "length": 50,
       "value": "\"[A\/B-Test Module] Remote parameters were applied\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 3461,
+      "offset": 3380,
       "length": 49,
       "value": "\"[A\/B-Test Module] CacheTestExperiment can't be \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 3540,
+      "offset": 3459,
       "length": 39,
       "value": "\"called after SDK has been initialized\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 3670,
+      "offset": 3589,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 3814,
+      "offset": 3733,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 3853,
+      "offset": 3772,
       "length": 83,
       "value": "\"In the \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "StringLiteral",
-      "offset": 3873,
+      "offset": 3792,
+      "length": 6,
+      "value": "\" method an error has occurred: The SDK is not initialized yet!\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4077,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 4116,
+      "length": 83,
+      "value": "\"In the \""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 4136,
       "length": 6,
       "value": "\" method an error has occurred: The SDK is not initialized yet!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/ABTest\/DTDRemoteConfig.swift",
       "kind": "Dictionary",
-      "offset": 4897,
+      "offset": 4815,
       "length": 3,
       "value": "[]"
     },
@@ -18696,7 +18718,7 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/HelpfulTools\/ABTestInitalData.swift",
       "kind": "BooleanLiteral",
-      "offset": 178,
+      "offset": 233,
       "length": 5,
       "value": "false"
     },
@@ -19480,175 +19502,175 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "Array",
-      "offset": 7276,
+      "offset": 7406,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 9275,
+      "offset": 9405,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "Array",
-      "offset": 9757,
+      "offset": 9887,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "Array",
-      "offset": 12107,
+      "offset": 12237,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13011,
+      "offset": 13141,
       "length": 58,
       "value": "\"[A\/B-Test Module] For user [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13063,
+      "offset": 13193,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13066,
+      "offset": 13196,
       "length": 1,
       "value": "\"] \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13093,
+      "offset": 13223,
       "length": 45,
       "value": "\"the remote configuration has been received:\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13162,
+      "offset": 13292,
       "length": 69,
       "value": "\"\n\tcurrent experiments version: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13230,
+      "offset": 13360,
       "length": 3,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13255,
+      "offset": 13385,
       "length": 86,
       "value": "\"\n\texperiments: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13306,
+      "offset": 13436,
       "length": 7,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13312,
+      "offset": 13442,
       "length": 23,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13334,
+      "offset": 13464,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13340,
+      "offset": 13470,
       "length": 3,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13365,
+      "offset": 13495,
       "length": 59,
       "value": "\"\n\tcurrent remote version: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13423,
+      "offset": 13553,
       "length": 3,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13448,
+      "offset": 13578,
       "length": 86,
       "value": "\"\n\tremote parameters: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13527,
+      "offset": 13657,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13533,
+      "offset": 13663,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "Array",
-      "offset": 15176,
+      "offset": 15306,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "Array",
-      "offset": 16087,
+      "offset": 16217,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 16211,
+      "offset": 16341,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 16875,
+      "offset": 17005,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/RemoteConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 19835,
+      "offset": 19965,
       "length": 4,
       "value": "true"
     },
@@ -20063,7 +20085,7 @@
       "kind": "StringLiteral",
       "offset": 143,
       "length": 7,
-      "value": "\"2.6.1\""
+      "value": "\"2.6.3\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/Analytics\/SdkConstraints.swift",
@@ -20313,63 +20335,63 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 921,
+      "offset": 996,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 2881,
+      "offset": 2956,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 3558,
+      "offset": 3633,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "Dictionary",
-      "offset": 4585,
+      "offset": 4660,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "Dictionary",
-      "offset": 7120,
+      "offset": 7195,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 10890,
+      "offset": 10965,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 10973,
+      "offset": 11048,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "Dictionary",
-      "offset": 11049,
+      "offset": 11124,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/Analytics\/DTDAnalytics.swift",
       "kind": "Dictionary",
-      "offset": 11128,
+      "offset": 11203,
       "length": 3,
       "value": "[]"
     },
@@ -21769,63 +21791,63 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "BooleanLiteral",
-      "offset": 2803,
+      "offset": 2921,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3051,
+      "offset": 3169,
       "length": 23,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3062,
+      "offset": 3180,
       "length": 1,
       "value": "\"-\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3073,
+      "offset": 3191,
       "length": 22,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3290,
+      "offset": 3408,
       "length": 23,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3301,
+      "offset": 3419,
       "length": 1,
       "value": "\"-\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3312,
+      "offset": 3430,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3442,
+      "offset": 3560,
       "length": 48,
       "value": "\"Cannot read \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Platform\/Collectors\/macOS\/IdentifierCollector.swift",
       "kind": "StringLiteral",
-      "offset": 3462,
+      "offset": 3580,
       "length": 4,
       "value": "\" when COPPA control enabled\""
     },
@@ -26543,28 +26565,28 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogicProxy.swift",
       "kind": "StringLiteral",
-      "offset": 1890,
+      "offset": 1942,
       "length": 80,
       "value": "\"In the \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogicProxy.swift",
       "kind": "StringLiteral",
-      "offset": 1907,
+      "offset": 1959,
       "length": 6,
       "value": "\" method an error has occurred: The SDK is not initialized yet!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogicProxy.swift",
       "kind": "BooleanLiteral",
-      "offset": 1991,
+      "offset": 2043,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogicProxy.swift",
       "kind": "BooleanLiteral",
-      "offset": 2023,
+      "offset": 2075,
       "length": 4,
       "value": "true"
     },
@@ -28286,245 +28308,273 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 3060,
+      "offset": 3406,
+      "length": 16,
+      "value": "\"dtd_empty_user\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
+      "kind": "Dictionary",
+      "offset": 3652,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
+      "kind": "StringLiteral",
+      "offset": 3734,
       "length": 16,
       "value": "\"dtd_empty_user\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 3479,
+      "offset": 4167,
       "length": 67,
       "value": "\"[A\/B-Test Module] Involved experiment [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 3534,
+      "offset": 4222,
       "length": 1,
       "value": "\"] canceled!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 3596,
+      "offset": 4284,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 3719,
+      "offset": 4407,
       "length": 97,
       "value": "\"[A\/B-Test Module] Offer request aborted, suitable experiments [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 3804,
+      "offset": 4492,
       "length": 1,
       "value": "\"] canceled!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 3969,
+      "offset": 4657,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 4165,
+      "offset": 4853,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7719,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 6226,
+      "offset": 7791,
       "length": 37,
       "value": "\"[A\/B-Test Module] changeUser called\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 7087,
+      "offset": 8652,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 7750,
+      "offset": 9315,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 8425,
+      "offset": 9990,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "Dictionary",
-      "offset": 11402,
+      "offset": 13171,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 12570,
+      "offset": 14339,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 12600,
+      "offset": 14369,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 12974,
+      "offset": 14743,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 13360,
+      "offset": 15129,
       "length": 95,
       "value": "\"[A\/B-Test Module] Suitable experiments [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 13435,
+      "offset": 15204,
       "length": 1,
       "value": "\"] marked as refused\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 13696,
+      "offset": 15465,
       "length": 88,
-      "value": "\"[A\/B-Test Module] Offer accept experiment id:[\/(marker.idKey)] group:[\""
+      "value": "\"[A\/B-Test Module] Offer accept experiment id:[\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 13782,
+      "offset": 15527,
+      "length": 1,
+      "value": "\"] group:[\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
+      "kind": "StringLiteral",
+      "offset": 15551,
       "length": 1,
       "value": "\"]\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "Dictionary",
-      "offset": 14021,
+      "offset": 15790,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 14745,
+      "offset": 16514,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 16656,
+      "offset": 18425,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 17717,
+      "offset": 19486,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 18009,
+      "offset": 19778,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 18054,
+      "offset": 19823,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 18197,
+      "offset": 19966,
       "length": 49,
       "value": "\"[A\/B-Test Module] Suitable experiment is found!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 19182,
+      "offset": 20951,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "IntegerLiteral",
-      "offset": 19226,
+      "offset": 20995,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 20121,
+      "offset": 21890,
       "length": 129,
       "value": "\"[A\/B-Test Module] Involved experiments [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 20223,
+      "offset": 21992,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 20229,
+      "offset": 21998,
       "length": 1,
       "value": "\"] was cancelled.\n\t\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "StringLiteral",
-      "offset": 20281,
+      "offset": 22050,
       "length": 22,
       "value": "\"Reason: time is over\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 20842,
+      "offset": 22611,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Modules\/ABTests\/ABTestLogic.swift",
       "kind": "BooleanLiteral",
-      "offset": 21436,
+      "offset": 23205,
       "length": 5,
       "value": "false"
     },
@@ -32793,15 +32843,22 @@
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorageProtocol.swift",
+      "kind": "Dictionary",
+      "offset": 1315,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorageProtocol.swift",
       "kind": "BooleanLiteral",
-      "offset": 1273,
+      "offset": 1609,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorageProtocol.swift",
       "kind": "StringLiteral",
-      "offset": 1336,
+      "offset": 1672,
       "length": 18,
       "value": "\"devtodev_remotes\""
     },
@@ -32969,28 +33026,49 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
       "kind": "Dictionary",
-      "offset": 1855,
+      "offset": 1985,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
       "kind": "Array",
-      "offset": 2061,
+      "offset": 2191,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
       "kind": "Dictionary",
-      "offset": 2869,
+      "offset": 3044,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
+      "kind": "Array",
+      "offset": 3250,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
+      "kind": "Dictionary",
+      "offset": 3599,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
       "kind": "Dictionary",
-      "offset": 2965,
+      "offset": 4165,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ABTests\/UserConfigService.swift",
+      "kind": "Dictionary",
+      "offset": 4261,
       "length": 3,
       "value": "[]"
     },
@@ -34747,308 +34825,336 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 3890,
+      "offset": 3878,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 4335,
-      "length": 54,
-      "value": "\"[Backend Module] parse identifiers. Error:  \""
+      "offset": 4035,
+      "length": 67,
+      "value": "\"[Backend Module] identifiers: empty response body with status 200\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 4388,
-      "length": 24,
+      "offset": 4605,
+      "length": 53,
+      "value": "\"[Backend Module] parse identifiers. Error: \""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
+      "kind": "StringLiteral",
+      "offset": 4657,
+      "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 4522,
+      "offset": 4750,
       "length": 3,
       "value": "202"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 4876,
-      "length": 57,
-      "value": "\"[Backend Module] parse retry parametr. Error:  \""
+      "offset": 4907,
+      "length": 67,
+      "value": "\"[Backend Module] identifiers: empty response body with status 202\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 4932,
-      "length": 24,
+      "offset": 5453,
+      "length": 57,
+      "value": "\"[Backend Module] parse retry parameter. Error: \""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
+      "kind": "StringLiteral",
+      "offset": 5509,
+      "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 5064,
+      "offset": 5602,
       "length": 3,
       "value": "422"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 5256,
+      "offset": 5806,
       "length": 74,
       "value": "\"[Backend Module] identifiers, unknown status code \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 5329,
-      "length": 24,
+      "offset": 5879,
+      "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 5886,
+      "offset": 6389,
       "length": 54,
       "value": "\"[Backend Module] Can't create a sent report request.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 6551,
+      "offset": 7054,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 6599,
+      "offset": 7102,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 6676,
+      "offset": 7179,
       "length": 77,
       "value": "\"[Backend Module] Failed to send Report, status code: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 6752,
+      "offset": 7255,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 6921,
+      "offset": 7424,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 7233,
+      "offset": 7736,
       "length": 67,
       "value": "\"[Backend Module] Can't create a request for receipt verification.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 7846,
+      "offset": 8349,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 8359,
+      "offset": 8456,
+      "length": 62,
+      "value": "\"[Backend Module] Can't decode receipt verification response.\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
+      "kind": "StringLiteral",
+      "offset": 8558,
+      "length": 45,
+      "value": "\" Error: empty response body with status 200\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
+      "kind": "StringLiteral",
+      "offset": 9225,
       "length": 73,
       "value": "\"[Backend Module] Receipt verification result: \n\t\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 8431,
+      "offset": 9297,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 8566,
+      "offset": 9432,
       "length": 48,
       "value": "\"[Backend Module] Can't parse verification data\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 8835,
+      "offset": 9701,
       "length": 99,
       "value": "\"[Backend Module] Can't decode receipt verification response. Error: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 8933,
+      "offset": 9799,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 9104,
+      "offset": 9970,
       "length": 80,
       "value": "\"[Backend Module] Failed to send a receipt, status code: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 9183,
+      "offset": 10049,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 9734,
+      "offset": 10600,
       "length": 57,
       "value": "\"[Backend Module] Can't create messaging config request.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 10966,
+      "offset": 11832,
       "length": 56,
       "value": "\"[Backend Module] Can't create A\/B-Test config request.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 11568,
+      "offset": 12434,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 11898,
+      "offset": 12764,
       "length": 94,
       "value": "\"[Backend Module] Can't decode A\/B-Test config response. Error: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 11991,
+      "offset": 12857,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 12544,
+      "offset": 13410,
       "length": 55,
       "value": "\"[Backend Module] Can't create A\/B-Test offer request.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 13144,
+      "offset": 14010,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 13591,
+      "offset": 14457,
       "length": 92,
       "value": "\"[Backend Module] Can't parse A\/B-Test offer response. Error: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 13682,
+      "offset": 14548,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "IntegerLiteral",
-      "offset": 14795,
+      "offset": 15661,
       "length": 3,
       "value": "451"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 14844,
+      "offset": 15710,
       "length": 57,
       "value": "\"Host is unavailable (451 Unavailable For Legal Reasons)\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 15483,
+      "offset": 16349,
       "length": 24,
       "value": "\"No internet connection\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 16098,
+      "offset": 16964,
       "length": 39,
       "value": "\" Error: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 16136,
+      "offset": 17002,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 16697,
+      "offset": 17563,
       "length": 61,
       "value": "\"[Backend Module] Switched from \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 16742,
+      "offset": 17608,
       "length": 2,
       "value": "\" to \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 16757,
+      "offset": 17623,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 17436,
+      "offset": 18302,
       "length": 51,
       "value": "\"[Backend Module] No more fallback hosts available\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "StringLiteral",
-      "offset": 17545,
+      "offset": 18411,
       "length": 26,
       "value": "\"Primary host unavailable\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/components\/Backend\/Repository\/BackendRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 17911,
+      "offset": 18777,
       "length": 5,
       "value": "false"
     },
@@ -37462,141 +37568,176 @@
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 342,
+      "length": 15,
+      "value": "\"NewTestConfig\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
+      "kind": "StringLiteral",
+      "offset": 385,
+      "length": 18,
+      "value": "\"ActiveTestConfig\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 499,
+      "offset": 585,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 717,
+      "offset": 803,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 1144,
+      "offset": 1230,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 1329,
+      "offset": 1415,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 1779,
+      "offset": 1865,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 2329,
+      "offset": 2415,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 2510,
+      "offset": 2596,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 2734,
+      "offset": 2820,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 3186,
+      "offset": 3272,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 3529,
+      "offset": 3615,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "IntegerLiteral",
-      "offset": 3645,
+      "offset": 3731,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "FloatLiteral",
-      "offset": 3766,
+      "offset": 3852,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 4203,
+      "offset": 4289,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11409,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "Dictionary",
-      "offset": 10214,
+      "offset": 12110,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "Dictionary",
-      "offset": 10543,
+      "offset": 12438,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
+      "kind": "Dictionary",
+      "offset": 12853,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
+      "kind": "Dictionary",
+      "offset": 13172,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 10700,
+      "offset": 13413,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 13833,
+      "offset": 16646,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "Array",
-      "offset": 16553,
+      "offset": 19998,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "Array",
-      "offset": 16894,
+      "offset": 20339,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/RemoteConfigStorage\/RemoteConfigStorage.swift",
       "kind": "BooleanLiteral",
-      "offset": 17350,
+      "offset": 20795,
       "length": 4,
       "value": "true"
     },
@@ -37799,9 +37940,23 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Extensions\/Encodable.swift",
       "kind": "StringLiteral",
-      "offset": 729,
+      "offset": 686,
+      "length": 45,
+      "value": "\"Cannot convert encoded data to UTF-8 string\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Extensions\/Encodable.swift",
+      "kind": "StringLiteral",
+      "offset": 867,
       "length": 29,
       "value": "\"Error in getting prettyJson\""
+    },
+    {
+      "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Extensions\/Encodable.swift",
+      "kind": "StringLiteral",
+      "offset": 1597,
+      "length": 43,
+      "value": "\"Cannot convert encoded data as dictionary\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/External\/AntiCheat\/DTDAntiCheat.swift",
@@ -37904,441 +38059,441 @@
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 3426,
+      "offset": 3425,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 3580,
+      "offset": 3579,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 3616,
+      "offset": 3615,
       "length": 72,
       "value": "\"Failed to get analytics configuration, using the default configuration\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 3941,
+      "offset": 3940,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 3979,
+      "offset": 3978,
       "length": 97,
       "value": "\"Receiving operation for user backend identifiers [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 4053,
+      "offset": 4052,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 4056,
+      "offset": 4055,
       "length": 1,
       "value": "\"] has been canceled\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 4145,
+      "offset": 4144,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 4500,
+      "offset": 4499,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 5332,
+      "offset": 5331,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 5381,
+      "offset": 5380,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 5574,
+      "offset": 5573,
       "length": 51,
       "value": "\"BackendIdentifiers: let's retry after: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 5624,
+      "offset": 5623,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 5742,
+      "offset": 5741,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 6154,
+      "offset": 6153,
       "length": 32,
       "value": "\"BackendIdentifiers: doNotRetry\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 6306,
+      "offset": 6305,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 6396,
+      "offset": 6395,
       "length": 36,
       "value": "\"BackendIdentifiers: \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 6431,
+      "offset": 6430,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 6605,
+      "offset": 6604,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 6725,
+      "offset": 6724,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 6770,
+      "offset": 6769,
       "length": 40,
       "value": "\"Failed to get user backend identifiers\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 7311,
+      "offset": 7310,
       "length": 37,
       "value": "\"In the process of receiving backend\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 7376,
+      "offset": 7375,
       "length": 52,
       "value": "\"identifiers from the server, the user was changed.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 7456,
+      "offset": 7455,
       "length": 33,
       "value": "\" Request the identifiers again.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 7934,
+      "offset": 7933,
       "length": 69,
       "value": "\"Once tracking is disabled, the devtodevID is invalid until changed!\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 8092,
+      "offset": 8091,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8412,
+      "offset": 8411,
       "length": 46,
       "value": "\"For [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8435,
+      "offset": 8434,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8438,
+      "offset": 8437,
       "length": 1,
       "value": "\"] user the updated \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8481,
+      "offset": 8480,
       "length": 68,
       "value": "\"backendIdentifiers are:\n\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8548,
+      "offset": 8547,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 8771,
+      "offset": 8770,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8809,
+      "offset": 8808,
       "length": 113,
       "value": "\"[A\/B-Test Module] Receiving operation for A\/B Test configuration [\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8899,
+      "offset": 8898,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 8902,
+      "offset": 8901,
       "length": 1,
       "value": "\"] has been canceled\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 8988,
+      "offset": 8987,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 9597,
+      "offset": 9596,
       "length": 68,
       "value": "\"[A\/B-Test Module] Trying to get A\/B Test configuration from server\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 10014,
+      "offset": 10013,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 10063,
+      "offset": 10062,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 10660,
+      "offset": 10659,
       "length": 70,
       "value": "\"[A\/B-Test Module] In the process of receiving A\/B Test configuration\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 10762,
+      "offset": 10761,
       "length": 41,
       "value": "\" from the server, the user was changed.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 10835,
+      "offset": 10834,
       "length": 35,
       "value": "\" Request the configuration again.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 11070,
+      "offset": 11069,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 11106,
+      "offset": 11105,
       "length": 56,
       "value": "\"[A\/B-Test Module] Failed to get A\/B Test configuration\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 11612,
+      "offset": 11611,
       "length": 57,
       "value": "\"[A\/B-Test Module] Trying get A\/B Test offer from server\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 12177,
+      "offset": 12176,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 12675,
+      "offset": 12674,
       "length": 54,
       "value": "\"[A\/B-Test Module]  In the process of receiving offer\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 12765,
+      "offset": 12764,
       "length": 41,
       "value": "\" from the server, the user was changed.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 12842,
+      "offset": 12841,
       "length": 27,
       "value": "\" Offer has been canceled.\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 13088,
+      "offset": 13087,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 13171,
+      "offset": 13170,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13206,
+      "offset": 13205,
       "length": 32,
       "value": "\"Failed to get experiment offer\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13934,
+      "offset": 13933,
       "length": 47,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13945,
+      "offset": 13944,
       "length": 1,
       "value": "\", retrying after \""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 13972,
+      "offset": 13971,
       "length": 7,
       "value": "\" seconds\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14055,
+      "offset": 14054,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14350,
+      "offset": 14349,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14365,
+      "offset": 14364,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "IntegerLiteral",
-      "offset": 14369,
+      "offset": 14368,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 14511,
+      "offset": 14510,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "StringLiteral",
-      "offset": 14549,
+      "offset": 14548,
       "length": 56,
       "value": "\"The query result was not applied. Tracking is Disabled\""
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 14626,
+      "offset": 14625,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mobile\/Develop\/workspace\/Dev-2-Dev_SDK_Apple_develop\/analytics\/Sources\/Internal\/Services\/ConfigService.swift",
       "kind": "BooleanLiteral",
-      "offset": 14657,
+      "offset": 14656,
       "length": 4,
       "value": "true"
     },
